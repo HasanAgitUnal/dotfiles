@@ -235,13 +235,7 @@ return {
                                 },
                         }
 
-                        local ensure_installed = {}
-                        for server_name, _ in pairs(servers or {}) do
-                                if server_name ~= "clangd" then
-                                        table.insert(ensure_installed, server_name)
-                                end
-                        end
-                        require("mason-tool-installer").setup({ ensure_installed = ensure_installed })
+                        require("mason-tool-installer").setup({ ensure_installed = {} })
                         require("mason-lspconfig").setup({
                                 handlers = {
                                         function(server_name)
