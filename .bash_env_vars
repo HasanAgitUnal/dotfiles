@@ -3,12 +3,6 @@ export EXT="/storage/emulated/091F-EDCF" # change with your sdcard
 export INT="/sdcard"
 export INTD="$INT/Download"
 
-if [[ -d $INT ]]; then
-        export JAVA_HOME="/data/data/com.termux/files/usr/lib/jvm"
-        export PATH="$JAVA_HOME/bin:$PATH"
-        export LD_LIBRARY_PATH="/data/data/com.termux/files/usr/lib:$LD_LIBRARY_PATH"
-fi
-
 export PATH="$HOME/.local/bin:$PATH"
 
 # apps
